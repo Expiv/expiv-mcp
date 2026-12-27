@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.expiv/mcp",
+  "title": "Expiv",
+  "description": "Plan trips and search live flights, hotels and tours. Free, and no account needed to search.",
+  "version": "1.10.0",
+  "websiteUrl": "https://expiv.com/en/mcp",
+  "repository": {
+    "url": "https://github.com/Expiv/expiv-mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://expiv.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://expiv.com/api/mcp" }
+  ]
+}

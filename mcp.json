@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "expiv": {
+      "type": "http",
+      "url": "https://expiv.com/api/mcp"
+    }
+  }
+}
